@@ -1,0 +1,86 @@
+---
+title: "Do Protected Bike Lanes Improve Street Safety?"
+subtitle: "A Spatial Analysis of NYC Traffic Crashes and Bicycle Infrastructure, 2023"
+author: "Raga Maddela"
+---
+
+## Exploring Bicycle Infrastructure and Street Safety
+
+New York City has expanded its bicycle infrastructure network
+as part of broader efforts to improve transportation safety
+and encourage sustainable mobility.
+
+However, public debate continues over whether bicycle
+infrastructure makes streets safer.
+
+This project investigates whether traffic crashes occurring
+near different types of bicycle infrastructure are associated
+with different injury and fatality outcomes.
+
+## Research Question
+
+**Is crash injury/fatality occurrence associated with bicycle facility type in New York City?**
+
+## Bicycle Facility Classifications
+
+The analysis examines three NYC Department of Transportation
+bicycle facility classifications:
+
+- **Class I: Protected** - Bicycle facilities separated or protected
+  from motor vehicle traffic.
+- **Class II: Conventional** - Dedicated bicycle lanes without
+  additional physical protection.
+- **Class III: Shared** - Roadways shared by cyclists and motor vehicles.
+
+## Research Methods
+
+This project combines:
+
+- NYC Motor Vehicle Collisions data from 2023
+- NYC DOT bicycle infrastructure data
+- Geographic Information Systems (GIS)
+- Spatial proximity analysis
+- Descriptive statistics
+- Interactive Plotly visualizations
+- Chi-square hypothesis testing
+
+## Key Findings
+
+The chi-square test identified a statistically significant
+association between bicycle facility type and crash injury/fatality
+occurrence (p < 0.05).
+
+However, the observed injury/fatality percentages were relatively
+similar across facility categories.
+
+These findings highlight the importance of distinguishing
+statistical significance from practical significance.
+
+The analysis identifies associations rather than establishing
+that bicycle infrastructure causes changes in crash outcomes.
+
+## Explore the Project
+
+### Interactive Maps
+
+Explore the geographic distribution of bicycle infrastructure,
+traffic crashes, and buffer zones throughout New York City.
+
+[**View Interactive Maps**](map.qmd)
+
+### Statistical Analysis
+
+Explore the descriptive statistics, interactive Plotly charts,
+and chi-square hypothesis test.
+
+[**View Statistical Analysis**](final_project_quarto.ipynb)
+
+## Data Sources
+
+- NYC Department of Transportation: Bicycle Routes
+- NYC Open Data: Motor Vehicle Collisions
+
+## About This Project
+
+This research was completed by Raga Maddela for the
+Statistics and Urban Data Analysis course.

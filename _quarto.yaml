@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - final_project_quarto.ipynb
+  resources:
+    - nyc_bike_crash_map.html
+    - lower_manhattan_bike_crashes.html
+    - images/
+
+website:
+  title: "NYC Bike Safety"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Interactive Maps"
+        href: map.qmd
+      - text: "Statistical Analysis"
+        href: final_project_quarto.ipynb
+
+  page-footer:
+    center: "Raga Maddela | NYC DOT Bicycle Routes and NYC Motor Vehicle Collisions"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    code-fold: true
+    code-summary: "Show the code"
+    code-tools: true

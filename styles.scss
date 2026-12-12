@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+
+$primary: #2A9D8F;
+$secondary: #457B9D;
+
+/*-- scss:rules --*/
+
+h1 {
+  color: #245B56;
+  font-weight: 700;
+}
+
+h2 {
+  color: #2A9D8F;
+  margin-top: 2rem;
+}
+
+iframe {
+  border-radius: 8px;
+  width: 100%;
+}
+
+.navbar {
+  font-weight: 500;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}

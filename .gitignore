@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints*
+
+# Quarto
+/.quarto/
+
+# Operating *ystem
+.DS_Store
+Thumbs.db
+
+# Tempo*ary files
+*.tmp
+**/*.quarto_ipynb

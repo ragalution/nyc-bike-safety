@@ -1,0 +1,55 @@
+---
+title: "Interactive Bicycle Infrastructure Maps"
+---
+
+# NYC Bicycle Infrastructure and Traffic Crashes
+
+These interactive maps explore the spatial relationship
+between bicycle infrastructure and traffic crashes
+in New York City during 2023.
+
+## Bicycle Facility Classifications
+
+- **Green:** Protected bicycle facilities (Class I)
+- **Orange:** Conventional bicycle facilities (Class II)
+- **Red:** Shared bicycle facilities (Class III)
+
+Crash locations are represented by:
+
+- **Red points:** At least one injury or fatality
+- **Blue points:** No recorded injury or fatality
+
+## NYC Citywide Map
+
+This map displays the geographic distribution of
+bicycle infrastructure and traffic crashes throughout NYC.
+
+<iframe
+  src="nyc_bike_crash_map.html"
+  width="100%"
+  height="650"
+  style="border:1px solid #ddd;"
+  title="NYC Bicycle Infrastructure Map">
+</iframe>
+
+## Lower Manhattan Map
+
+This neighborhood-level map provides a closer look at
+bicycle infrastructure, crash locations, and buffer zones.
+
+<iframe
+  src="lower_manhattan_bike_crashes.html"
+  width="100%"
+  height="650"
+  style="border:1px solid #ddd;"
+  title="Lower Manhattan Bicycle Safety Map">
+</iframe>
+
+## Interpretation
+
+These maps illustrate the geographic relationships
+between bicycle infrastructure and recorded traffic crashes.
+
+However, spatial proximity does not establish causation.
+Traffic volumes, street characteristics, and other factors
+may influence the observed crash outcomes.
