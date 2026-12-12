@@ -1,30 +1,100 @@
 /*-- scss:defaults --*/
 
-$primary: #2A9D8F;
-$secondary: #457B9D;
+/* Main colors */
+
+$primary: #6A1B9A;
+$secondary: #C2185B;
+
+$body-bg: #FFFFFF;
+$body-color: #292436;
+
+$link-color: #A31580;
 
 /*-- scss:rules --*/
 
+/* Main page title */
+
 h1 {
-  color: #245B56;
+  color: #6A1B9A;
   font-weight: 700;
 }
 
+/* Section headings */
+
 h2 {
-  color: #2A9D8F;
+  color: #C2185B;
   margin-top: 2rem;
+  font-weight: 600;
 }
 
+/* Subheadings */
+
+h3 {
+  color: #7B2CBF;
+}
+
+/* Navigation bar */
+
+.navbar {
+  background-color: #6A1B9A !important;
+  font-weight: 500;
+}
+
+/* Navigation links */
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: white !important;
+}
+
+/* Navigation hover */
+
+.navbar .nav-link:hover {
+  color: #F8BBD0 !important;
+}
+
+/* Links */
+
+a {
+  color: #A31580;
+}
+
+a:hover {
+  color: #6A1B9A;
+}
+
+/* Blockquotes */
+
+blockquote {
+  border-left: 4px solid #C2185B;
+  background-color: #F3E5F5;
+  padding: 12px 18px;
+  border-radius: 4px;
+}
+
+/* Tables */
+
+table thead {
+  background-color: #F3E5F5;
+}
+
+/* Interactive maps */
+
 iframe {
+  border: 2px solid #E1BEE7;
   border-radius: 8px;
   width: 100%;
 }
 
-.navbar {
-  font-weight: 500;
-}
+/* Images */
 
 img {
   max-width: 100%;
   border-radius: 8px;
+}
+
+/* Footer */
+
+.nav-footer {
+  border-top: 2px solid #E1BEE7;
 }
