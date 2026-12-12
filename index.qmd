@@ -84,3 +84,19 @@ and chi-square hypothesis test.
 
 This research was completed by Raga Maddela for the
 Statistics and Urban Data Analysis course.
+
+## About Me
+
+Hi, I'm Raga Maddela!
+
+I'm interested in urban planning, transportation safety,
+and the ways data can help us better understand cities.
+
+This project combines my interests in bicycle infrastructure,
+street safety, and spatial data analysis to investigate how
+different types of bicycle facilities relate to traffic
+crash outcomes in New York City.
+
+Through this research, I hope to contribute to more
+informed discussions about transportation planning
+and safer urban streets.
