@@ -46,18 +46,24 @@ This project combines:
 
 ## Key Findings
 
-The chi-square test identified a statistically significant
-association between bicycle facility type and crash injury/fatality
-occurrence (p < 0.05).
+After assigning each crash to its nearest eligible bicycle
+facility within 50 feet and excluding ambiguous facility
+assignments, a chi-square test of independence was conducted.
 
-However, the observed injury/fatality percentages were relatively
-similar across facility categories.
+The analysis did not identify a statistically significant
+association between bicycle facility type and the occurrence
+of injuries or fatalities (p > 0.05).
 
-These findings highlight the importance of distinguishing
-statistical significance from practical significance.
+Therefore, the null hypothesis of independence was not rejected.
 
-The analysis identifies associations rather than establishing
-that bicycle infrastructure causes changes in crash outcomes.
+This finding does not establish that protected, conventional,
+and shared bicycle facilities are equally safe.
+
+Differences in traffic volume, street characteristics,
+and infrastructure placement may influence crash outcomes.
+
+The analysis identifies statistical associations rather
+than establishing causal relationships.
 
 ## Explore the Project
 
@@ -79,6 +85,7 @@ and chi-square hypothesis test.
 
 - NYC Department of Transportation: Bicycle Routes
 - NYC Open Data: Motor Vehicle Collisions
+- NYC Census Tract Data
 
 ## About This Project
 
