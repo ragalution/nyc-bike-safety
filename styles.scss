@@ -1,100 +1,72 @@
 /*-- scss:defaults --*/
 
-/* Main colors */
+/* NYC Streets Plan-inspired colors */
 
-$primary: #6A1B9A;
-$secondary: #C2185B;
+$primary: #870D89;
+$secondary: #9254A1;
 
 $body-bg: #FFFFFF;
-$body-color: #292436;
+$body-color: #29252D;
 
-$link-color: #A31580;
+$link-color: #159B6B;
+
+$navbar-bg: #870D89;
+$navbar-fg: #FFFFFF;
 
 /*-- scss:rules --*/
 
-/* Main page title */
-
 h1 {
-  color: #6A1B9A;
+  color: #870D89;
   font-weight: 700;
 }
 
-/* Section headings */
-
 h2 {
-  color: #C2185B;
-  margin-top: 2rem;
+  color: #870D89;
   font-weight: 600;
+  margin-top: 2rem;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #E9B5D9;
 }
-
-/* Subheadings */
 
 h3 {
-  color: #7B2CBF;
+  color: #9254A1;
 }
-
-/* Navigation bar */
 
 .navbar {
-  background-color: #6A1B9A !important;
-  font-weight: 500;
+  background-color: #870D89 !important;
 }
-
-/* Navigation links */
 
 .navbar .nav-link,
 .navbar .navbar-brand {
   color: white !important;
 }
 
-/* Navigation hover */
-
 .navbar .nav-link:hover {
-  color: #F8BBD0 !important;
+  color: #B9E5CE !important;
 }
 
-/* Links */
-
 a {
-  color: #A31580;
+  color: #159B6B;
 }
 
 a:hover {
-  color: #6A1B9A;
+  color: #C53691;
 }
-
-/* Blockquotes */
 
 blockquote {
-  border-left: 4px solid #C2185B;
-  background-color: #F3E5F5;
-  padding: 12px 18px;
-  border-radius: 4px;
+  background-color: #F3E7F4;
+  border-left: 5px solid #870D89;
+  padding: 15px;
+  border-radius: 6px;
 }
-
-/* Tables */
-
-table thead {
-  background-color: #F3E5F5;
-}
-
-/* Interactive maps */
 
 iframe {
-  border: 2px solid #E1BEE7;
-  border-radius: 8px;
+  border: 2px solid #E9B5D9;
+  border-radius: 10px;
   width: 100%;
 }
 
-/* Images */
-
-img {
-  max-width: 100%;
-  border-radius: 8px;
-}
-
-/* Footer */
-
 .nav-footer {
-  border-top: 2px solid #E1BEE7;
+  border-top: 3px solid #870D89;
+  background-color: #F3E7F4;
 }

@@ -1,55 +1,108 @@
 ---
-title: "Interactive Bicycle Infrastructure Maps"
+title: "Interactive Maps"
 ---
 
-# NYC Bicycle Infrastructure and Traffic Crashes
+# NYC Bicycle Infrastructure and Traffic Safety
 
-These interactive maps explore the spatial relationship
-between bicycle infrastructure and traffic crashes
-in New York City during 2023.
+This project uses geographic information systems (GIS) to investigate
+the relationship between bicycle infrastructure and traffic crash
+outcomes in New York City during 2023.
 
-## Bicycle Facility Classifications
+Three interactive maps illustrate bicycle infrastructure, traffic
+crash locations, and the geographic distribution of injuries
+and fatalities.
 
-- **Green:** Protected bicycle facilities (Class I)
-- **Orange:** Conventional bicycle facilities (Class II)
-- **Red:** Shared bicycle facilities (Class III)
+## Map 1: Bicycle Infrastructure and Traffic Crashes
 
-Crash locations are represented by:
+This map displays NYC bicycle facilities classified according
+to NYC DOT's bicycle facility classifications:
 
-- **Red points:** At least one injury or fatality
-- **Blue points:** No recorded injury or fatality
+- **Class I: Protected** - Bicycle facilities with physical separation
+  or protection from motor vehicle traffic.
+- **Class II: Conventional** - Dedicated bicycle lanes without
+  additional physical protection.
+- **Class III: Shared** - Roadways where cyclists share space
+  with motor vehicles.
 
-## NYC Citywide Map
+Traffic crashes are displayed as points, distinguished by whether
+at least one injury or fatality occurred.
 
-This map displays the geographic distribution of
-bicycle infrastructure and traffic crashes throughout NYC.
+Transparent buffer zones illustrate the 50-foot proximity threshold
+used to identify crashes near bicycle infrastructure.
 
 <iframe
   src="nyc_bike_crash_map.html"
   width="100%"
   height="650"
-  style="border:1px solid #ddd;"
-  title="NYC Bicycle Infrastructure Map">
+  style="border:2px solid #E9B5D9; border-radius:10px;"
+  title="NYC Bicycle Infrastructure and Traffic Crashes">
 </iframe>
 
-## Lower Manhattan Map
+## Map 2: Traffic Fatalities by Census Tract
 
-This neighborhood-level map provides a closer look at
-bicycle infrastructure, crash locations, and buffer zones.
+This choropleth map displays the geographic distribution of
+traffic fatalities across New York City census tracts during 2023.
+
+Traffic crash locations were spatially joined to census tract
+boundaries using GeoPandas.
+
+The total number of people killed was aggregated for each
+census tract.
+
+- **Light purple:** Fewer recorded fatalities.
+- **Dark purple:** More recorded fatalities.
+- **Green lines:** Protected bicycle facilities.
+
+Hovering over a census tract displays its recorded crash,
+injury, and fatality totals.
 
 <iframe
-  src="lower_manhattan_bike_crashes.html"
+  src="nyc_fatalities_by_census_tract.html"
   width="100%"
   height="650"
-  style="border:1px solid #ddd;"
-  title="Lower Manhattan Bicycle Safety Map">
+  style="border:2px solid #E9B5D9; border-radius:10px;"
+  title="NYC Traffic Fatalities by Census Tract">
 </iframe>
 
-## Interpretation
+## Map 3: Traffic Injuries by Census Tract
 
-These maps illustrate the geographic relationships
-between bicycle infrastructure and recorded traffic crashes.
+This choropleth map displays the geographic distribution of
+traffic injuries across NYC census tracts during 2023.
 
-However, spatial proximity does not establish causation.
-Traffic volumes, street characteristics, and other factors
-may influence the observed crash outcomes.
+Traffic crash locations were spatially joined to census tract
+boundaries, and the total number of people injured was
+calculated for each tract.
+
+- **Light purple:** Fewer recorded injuries.
+- **Dark purple:** More recorded injuries.
+- **Green lines:** Protected bicycle facilities.
+
+Because injuries occur more frequently than fatalities,
+this visualization provides additional geographic detail
+about traffic crash outcomes.
+
+<iframe
+  src="nyc_injuries_by_census_tract.html"
+  width="100%"
+  height="650"
+  style="border:2px solid #E9B5D9; border-radius:10px;"
+  title="NYC Traffic Injuries by Census Tract">
+</iframe>
+
+## Interpretation and Limitations
+
+These maps illustrate the geographic distribution of traffic
+crashes, injuries, fatalities, and bicycle infrastructure.
+
+However, several limitations should be considered:
+
+- Injury and fatality totals are not adjusted for traffic volume.
+- Census tracts differ in population, size, and transportation activity.
+- Bicycle infrastructure is not randomly distributed across NYC.
+- Geographic proximity does not establish causation.
+- The census tract maps show geographic concentrations rather
+  than individual crash risk.
+
+The maps provide additional spatial context for the statistical
+analysis but do not establish whether bicycle infrastructure
+directly causes differences in crash outcomes.
